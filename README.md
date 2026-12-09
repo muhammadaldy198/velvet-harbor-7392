@@ -1,5 +1,9 @@
 # Velvet Harbor
 
+[![make.fun · u-jefflie-two-sentence-ai-horror-6a5a2df9](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![rank](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/muhammadaldy198/velvet-harbor-7392/rank.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+[![reward](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/muhammadaldy198/velvet-harbor-7392/reward.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
 A deterministic program that writes a two-sentence AI horror story to `/output/entry.txt`.
